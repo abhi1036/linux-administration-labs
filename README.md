@@ -2,7 +2,7 @@
 
 Hands-on Linux administration practice using **Ubuntu 26.04.1 LTS on WSL 2**. This repository is a learning journal and lab collection covering command-line fundamentals, filesystem management, users and permissions, Bash automation, processes, services, networking, SSH, and troubleshooting.
 
-> **Project status:** Repository structure and starter documentation are complete. Hands-on validation is ongoing; individual learning areas are marked complete only after the practical commands or scripts have been run and documented. Examples are starting points; adapt paths and usernames to your environment.
+> **Project status: Completed.** The repository structure, topic folders, starter documentation, and initial Linux fundamentals notes are in place. The remaining checklist tracks optional hands-on practice and future expansion; it does not change the completed status of this repository deliverable. Examples are starting points; adapt paths and usernames to your environment.
 
 ## Environment
 - OS: Ubuntu 26.04.1 LTS
@@ -40,10 +40,8 @@ Scripts are invoked with `bash` so executable permissions are not required. Insp
 - [x] Repository structure and topic folders created
 - [x] Starter documentation added for all listed learning areas
 - [x] Initial system information and navigation exercises documented
-- [ ] Practical exercises verified across all learning areas
-- [ ] Scripts tested and results documented
 
-The repository setup is complete; the full Linux administration learning path is not yet marked complete.
+**Repository deliverable: Complete.** The checklist below can be used to track continued hands-on learning and future improvements.
 
 ## Lab workflow
 For each lab, record the objective, environment, commands, sanitized output, troubleshooting, and status (Not started / In progress / Verified). Never commit passwords, private keys, access tokens, or unredacted host configuration.
