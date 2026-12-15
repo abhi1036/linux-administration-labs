@@ -1,12 +1,13 @@
 # Linux Administration Labs
 
-Hands-on Linux administration practice using **Ubuntu 24.04 on WSL 2**. This repository is a learning journal and lab collection covering command-line fundamentals, filesystem management, users and permissions, Bash automation, processes, services, networking, SSH, and troubleshooting.
+Hands-on Linux administration practice using **Ubuntu 26.04.1 LTS on WSL 2**. This repository is a learning journal and lab collection covering command-line fundamentals, filesystem management, users and permissions, Bash automation, processes, services, networking, SSH, and troubleshooting.
 
 > **Lab status:** This repository is being built incrementally. A topic is marked complete only after its commands or script have been run and the result documented. Examples are starting points; adapt paths and usernames to your environment.
 
 ## Environment
-- OS: Ubuntu 24.04 LTS
+- OS: Ubuntu 26.04.1 LTS
 - Runtime: WSL 2 on Windows 11
+- Kernel: Linux 6.18.1-microsoft-standard-WSL2 (as reported during initial lab setup)
 - Shell: Bash
 
 ## Repository map
