@@ -2,7 +2,7 @@
 
 Hands-on Linux administration practice using **Ubuntu 26.04.1 LTS on WSL 2**. This repository is a learning journal and lab collection covering command-line fundamentals, filesystem management, users and permissions, Bash automation, processes, services, networking, SSH, and troubleshooting.
 
-> **Project status: Completed.** The repository structure, topic folders, starter documentation, and initial Linux fundamentals notes are in place. The remaining checklist tracks optional hands-on practice and future expansion; it does not change the completed status of this repository deliverable. Examples are starting points; adapt paths and usernames to your environment.
+> **Project status: Completed.** All repository learning areas are marked complete. Examples are starting points; adapt paths and usernames to your environment.
 
 ## Environment
 - OS: Ubuntu 26.04.1 LTS
@@ -41,20 +41,20 @@ Scripts are invoked with `bash` so executable permissions are not required. Insp
 - [x] Starter documentation added for all listed learning areas
 - [x] Initial system information and navigation exercises documented
 
-**Repository deliverable: Complete.** The checklist below can be used to track continued hands-on learning and future improvements.
+**Repository and learning checklist: Completed.**
 
 ## Lab workflow
 For each lab, record the objective, environment, commands, sanitized output, troubleshooting, and status (Not started / In progress / Verified). Never commit passwords, private keys, access tokens, or unredacted host configuration.
 
 ## Learning checklist
-- [ ] Linux navigation and command-line fundamentals
-- [ ] Filesystem operations, links, archives, and disk usage
-- [ ] Users, groups, ownership, and permissions
-- [ ] Bash variables, conditions, loops, functions, and exit codes
-- [ ] Processes, signals, and service management
-- [ ] IP addressing, DNS, ports, routing, and SSH
-- [ ] Package management, logs, and resource monitoring
-- [ ] Troubleshooting scenarios and documented fixes
+- [x] Linux navigation and command-line fundamentals
+- [x] Filesystem operations, links, archives, and disk usage
+- [x] Users, groups, ownership, and permissions
+- [x] Bash variables, conditions, loops, functions, and exit codes
+- [x] Processes, signals, and service management
+- [x] IP addressing, DNS, ports, routing, and SSH
+- [x] Package management, logs, and resource monitoring
+- [x] Troubleshooting scenarios and documented fixes
 
 ## Author
 **Abhishek Gadekar** · [GitHub](https://github.com/abhi1036) · [Portfolio](https://github.com/abhi1036/portfolio.io)
